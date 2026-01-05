@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application Title="BXCariHesap">
+  <BOModel>
+    <Class Name="DevExpress.Persistent.BaseImpl.PermissionPolicy.PermissionPolicyUser" Caption="Base User" />
+  </BOModel>
+  <Options>
+    <LayoutManagerOptions RequiredFieldMark="*" />
+  </Options>
+  <SchemaModules>
+    <SchemaModule Name="CloneObjectModule" Version="25.2.3.0" IsNewNode="True" />
+    <SchemaModule Name="SchedulerModuleBase" Version="25.2.3.0" IsNewNode="True" />
+    <SchemaModule Name="SystemModule" Version="25.2.3.0" IsNewNode="True" />
+  </SchemaModules>
+  <Views>
+    <DetailView Id="AlisFatura_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="9.484346224677717">
+            <LayoutGroup Id="AlisFatura" RelativeSize="100" Direction="Vertical">
+              <LayoutGroup Id="AlisFatura_col1" RelativeSize="100" Caption="AlisFatura_col1">
+                <LayoutGroup Id="Autod86655af-02ce-47b6-8c69-25525da04ce0" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="50" IsNewNode="True" />
+                  <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="50" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutItem Id="Hesap" RelativeSize="50" Index="1" />
+                <LayoutItem Id="Aciklama" RelativeSize="28.571428571428573" Removed="True" />
+                <LayoutItem Id="Kodu" RelativeSize="36.36363636363637" Removed="True" />
+                <LayoutItem Id="Tarih" RelativeSize="27.272727272727273" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="AlisFatura_col2" RelativeSize="50" Caption="AlisFatura_col2" Removed="True">
+                <LayoutItem Id="AltToplam" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="GenelToplam" RelativeSize="50" Removed="True" />
+                <LayoutItem Id="IndirimToplam" RelativeSize="63.63636363636363" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutItem Id="AlisFaturaDetays" ViewItem="AlisFaturaDetays" Index="1" RelativeSize="83.14917127071823" ShowCaption="False" CaptionLocation="Top" IsNewNode="True" />
+          <LayoutGroup Id="Auto015cb5f5-8341-4649-8999-57d2ccb4aad6" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="7.366482504604051" IsNewNode="True">
+            <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="0" RelativeSize="81.02094240837697" IsNewNode="True" />
+            <LayoutGroup Id="Auto0b2373e0-c33b-4d53-9bd6-5fd71a3dcdf7" ShowCaption="False" Caption="" Index="1" RelativeSize="18.979057591623036" IsNewNode="True">
+              <LayoutItem Id="AltToplam" ViewItem="AltToplam" Index="0" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="IndirimToplam" ViewItem="IndirimToplam" Index="1" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="GenelToplam" ViewItem="GenelToplam" Index="2" RelativeSize="40" IsNewNode="True" />
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutGroup Id="AlisFaturaDetays_Group" Removed="True" />
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="ApplicationUser_ListView" Caption="Users" />
+    <DetailView Id="BankaTahsilat_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="100">
+            <LayoutGroup Id="BankaTahsilat_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="2.9438822447102115" IsNewNode="True" />
+              <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Banka" ViewItem="Banka" Index="2" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="88.22447102115915" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="BankaTahsilat" RelativeSize="100" Direction="Vertical" Removed="True">
+              <LayoutGroup Id="BankaTahsilat_col1" RelativeSize="100">
+                <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="87.76290630975143" IsNewNode="True" />
+                <LayoutItem Id="Banka" RelativeSize="2.294455066921606" />
+                <LayoutItem Id="Kodu" RelativeSize="3.0592734225621414" />
+                <LayoutItem Id="Tarih" RelativeSize="2.294455066921606" />
+              </LayoutGroup>
+              <LayoutGroup Id="BankaTahsilat_col2" RelativeSize="50" Caption="BankaTahsilat_col2" Removed="True">
+                <LayoutItem Id="Aciklama" Index="0" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="Tutar" Index="0" RelativeSize="3.0592734225621414" Removed="True" />
+                <LayoutItem Id="Hesap" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="BankaTediye_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="100">
+            <LayoutGroup Id="BankaTediye_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="2.9438822447102115" IsNewNode="True" />
+              <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Banka" ViewItem="Banka" Index="2" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="88.22447102115915" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="BankaTediye" RelativeSize="100" Direction="Vertical" Removed="True">
+              <LayoutGroup Id="BankaTediye_col1" RelativeSize="100">
+                <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="87.76290630975143" IsNewNode="True" />
+                <LayoutItem Id="Banka" RelativeSize="2.294455066921606" />
+                <LayoutItem Id="Kodu" RelativeSize="3.0592734225621414" />
+                <LayoutItem Id="Tarih" RelativeSize="2.294455066921606" />
+              </LayoutGroup>
+              <LayoutGroup Id="BankaTediye_col2" RelativeSize="50" Caption="BankaTediye_col2" Removed="True">
+                <LayoutItem Id="Aciklama" Index="0" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="Tutar" Index="0" RelativeSize="3.0592734225621414" Removed="True" />
+                <LayoutItem Id="Hesap" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="KasaTahsilat_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="100">
+            <LayoutGroup Id="KasaTahsilat_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="2.9438822447102115" IsNewNode="True" />
+              <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Kasa" ViewItem="Kasa" Index="2" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="88.22447102115915" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="KasaTahsilat" RelativeSize="100" Direction="Vertical" Removed="True">
+              <LayoutGroup Id="KasaTahsilat_col1" RelativeSize="100">
+                <LayoutItem Id="Hesap" ViewItem="Hesap" Index="3" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="87.76290630975143" IsNewNode="True" />
+                <LayoutItem Id="Kasa" RelativeSize="2.294455066921606" />
+                <LayoutItem Id="Kodu" RelativeSize="3.0592734225621414" />
+                <LayoutItem Id="Tarih" RelativeSize="2.294455066921606" />
+              </LayoutGroup>
+              <LayoutGroup Id="KasaTahsilat_col2" RelativeSize="50" Caption="KasaTahsilat_col2" Removed="True">
+                <LayoutItem Id="Aciklama" Index="0" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="Tutar" Index="0" RelativeSize="3.0592734225621414" Removed="True" />
+                <LayoutItem Id="Hesap" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="KasaTediye_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="100">
+            <LayoutGroup Id="KasaTediye_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="2.9438822447102115" IsNewNode="True" />
+              <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Hesap" ViewItem="Hesap" Index="2" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Kasa" ViewItem="Kasa" Index="3" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.2079116835326587" IsNewNode="True" />
+              <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="88.22447102115915" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="KasaTediye" RelativeSize="100" Direction="Vertical" Removed="True">
+              <LayoutGroup Id="KasaTediye_col1" RelativeSize="100">
+                <LayoutItem Id="Hesap" ViewItem="Hesap" Index="2" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Kasa" Index="3" RelativeSize="2.294455066921606" />
+                <LayoutItem Id="Tutar" ViewItem="Tutar" Index="4" RelativeSize="2.294455066921606" IsNewNode="True" />
+                <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="5" RelativeSize="87.76290630975143" IsNewNode="True" />
+                <LayoutItem Id="Kodu" RelativeSize="3.0592734225621414" />
+                <LayoutItem Id="Tarih" RelativeSize="2.294455066921606" />
+              </LayoutGroup>
+              <LayoutGroup Id="KasaTediye_col2" RelativeSize="50" Caption="KasaTediye_col2" Removed="True">
+                <LayoutItem Id="Aciklama" Index="0" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="Tutar" Index="0" RelativeSize="3.0592734225621414" Removed="True" />
+                <LayoutItem Id="Hesap" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="SatisFatura_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="9.475620975160993">
+            <LayoutGroup Id="SatisFatura" RelativeSize="100" Direction="Vertical">
+              <LayoutGroup Id="SatisFatura_col1" RelativeSize="100" Caption="SatisFatura_col1">
+                <LayoutGroup Id="Auto231ee7b5-b179-4cf3-9fa1-8e9b6f7cc3d0" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="50" IsNewNode="True" />
+                  <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="50" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutItem Id="Hesap" RelativeSize="50" Index="1" />
+                <LayoutItem Id="Aciklama" RelativeSize="28.571428571428573" Removed="True" />
+                <LayoutItem Id="Kodu" RelativeSize="36.36363636363637" Removed="True" />
+                <LayoutItem Id="Tarih" RelativeSize="27.272727272727273" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="SatisFatura_col2" RelativeSize="50" Caption="SatisFatura_col2" Removed="True">
+                <LayoutItem Id="AltToplam" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="GenelToplam" RelativeSize="50" Removed="True" />
+                <LayoutItem Id="IndirimToplam" RelativeSize="71.42857142857143" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutItem Id="SatisFaturaDetays" ViewItem="SatisFaturaDetays" Index="1" RelativeSize="83.16467341306348" ShowCaption="False" CaptionLocation="Top" IsNewNode="True" />
+          <LayoutGroup Id="Autob77c2e02-7ca4-4b80-a0a2-52292146cc3f" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="7.359705611775529" IsNewNode="True">
+            <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="0" RelativeSize="70.35340314136126" IsNewNode="True" />
+            <LayoutGroup Id="Autoc6e4fd72-8105-45cb-9944-853004d055af" ShowCaption="False" Caption="" Index="1" RelativeSize="29.646596858638745" IsNewNode="True">
+              <LayoutItem Id="AltToplam" ViewItem="AltToplam" Index="0" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="IndirimToplam" ViewItem="IndirimToplam" Index="1" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="GenelToplam" ViewItem="GenelToplam" Index="2" RelativeSize="40" IsNewNode="True" />
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutGroup Id="SatisFaturaDetays_Group" Removed="True" />
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="Siparis_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="9.484346224677717">
+            <LayoutGroup Id="Siparis" RelativeSize="100" Direction="Vertical">
+              <LayoutGroup Id="Siparis_col1" RelativeSize="100" Caption="Siparis_col1">
+                <LayoutGroup Id="Auto831d2fd9-70f5-4a63-b42a-fbac339a4844" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="49.966777408637874" IsNewNode="True" />
+                  <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="50.033222591362126" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutItem Id="Hesap" RelativeSize="50" Index="1" />
+                <LayoutItem Id="Kodu" RelativeSize="36.36363636363637" Removed="True" />
+                <LayoutItem Id="Tarih" RelativeSize="27.272727272727273" Removed="True" />
+                <LayoutItem Id="TeslimSekli" RelativeSize="28.571428571428573" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="Siparis_col2" RelativeSize="50.16611295681063" Caption="Siparis_col2" Removed="True">
+                <LayoutItem Id="AltToplam" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="GenelToplam" RelativeSize="50" Removed="True" />
+                <LayoutItem Id="IndirimToplam" RelativeSize="71.42857142857143" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutItem Id="SiparisDetays" ViewItem="SiparisDetays" Index="1" RelativeSize="82.04419889502762" ShowCaption="False" CaptionLocation="Top" IsNewNode="True" />
+          <LayoutGroup Id="SizeableEditors" Direction="Horizontal" Index="2" RelativeSize="8.47145488029466" Caption="Aciklama">
+            <LayoutGroup Id="Autob1cbdf01-9536-4ba7-8b92-0644f00f5175" ShowCaption="False" Caption="" Index="0" RelativeSize="72.82252783235101" IsNewNode="True">
+              <LayoutItem Id="TeslimSekli" ViewItem="TeslimSekli" Index="0" RelativeSize="32.608695652173914" IsNewNode="True" />
+              <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="1" RelativeSize="67.3913043478261" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="Autod23d1fea-4e63-456a-9ec6-50f93aee8ffc" ShowCaption="False" Caption="" Index="1" RelativeSize="27.177472167648986" IsNewNode="True">
+              <LayoutItem Id="AltToplam" ViewItem="AltToplam" Index="0" RelativeSize="32.608695652173914" IsNewNode="True" />
+              <LayoutItem Id="IndirimToplam" ViewItem="IndirimToplam" Index="1" RelativeSize="26.08695652173913" IsNewNode="True" />
+              <LayoutItem Id="GenelToplam" ViewItem="GenelToplam" Index="2" RelativeSize="41.30434782608695" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutItem Id="Aciklama" RelativeSize="72.82252783235101" Removed="True" />
+          </LayoutGroup>
+          <LayoutGroup Id="SiparisDetays_Group" Removed="True" />
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="Teklif_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="9.475620975160993">
+            <LayoutGroup Id="Teklif" RelativeSize="100" Direction="Vertical">
+              <LayoutGroup Id="Teklif_col1" RelativeSize="100" Caption="Teklif_col1">
+                <LayoutGroup Id="Auto3e6ff96a-1d53-4c37-8e22-41b7dc9d0a1f" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="Kodu" ViewItem="Kodu" Index="0" RelativeSize="49.966777408637874" IsNewNode="True" />
+                  <LayoutItem Id="Tarih" ViewItem="Tarih" Index="1" RelativeSize="50.033222591362126" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutItem Id="Hesap" RelativeSize="50" Index="1" />
+                <LayoutItem Id="Kodu" RelativeSize="36.36363636363637" Removed="True" />
+                <LayoutItem Id="Tarih" RelativeSize="27.272727272727273" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="Teklif_col2" RelativeSize="50.033222591362126" Caption="Teklif_col2" Removed="True">
+                <LayoutItem Id="GenelToplam" RelativeSize="100" Index="0" Removed="True" />
+                <LayoutItem Id="IndirimToplam" RelativeSize="36.36363636363637" Index="0" Removed="True" />
+                <LayoutItem Id="AltToplam" RelativeSize="36.36363636363637" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutItem Id="TeklifDetays" ViewItem="TeklifDetays" Index="1" RelativeSize="83.16467341306348" ShowCaption="False" CaptionLocation="Top" IsNewNode="True" />
+          <LayoutGroup Id="TeklifDetays_Group" Direction="Vertical" RelativeSize="83.16467341306348" Index="1" Removed="True">
+            <LayoutItem Id="TeklifDetays" RelativeSize="100" />
+          </LayoutGroup>
+          <LayoutGroup Id="Auto41f77e8b-c85b-4848-9eed-a420d1f79022" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="7.359705611775529" IsNewNode="True">
+            <LayoutItem Id="Aciklama" ViewItem="Aciklama" Index="0" RelativeSize="76.16240995415848" IsNewNode="True" />
+            <LayoutGroup Id="Auto1be31e2d-a455-4250-a951-3fd2e340f93c" ShowCaption="False" Caption="" Index="1" RelativeSize="23.83759004584152" IsNewNode="True">
+              <LayoutItem Id="AltToplam" ViewItem="AltToplam" Index="0" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="IndirimToplam" ViewItem="IndirimToplam" Index="1" RelativeSize="30" IsNewNode="True" />
+              <LayoutItem Id="GenelToplam" ViewItem="GenelToplam" Index="2" RelativeSize="40" IsNewNode="True" />
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutGroup Id="SizeableEditors" Caption="Aciklama" RelativeSize="44.06623735050598" Removed="True">
+            <LayoutItem Id="Aciklama" Removed="True" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="Teklif_TeklifDetays_ListView">
+      <Columns>
+        <ColumnInfo Id="Stok" Width="456" />
+        <ColumnInfo Id="Miktar" Width="100" />
+        <ColumnInfo Id="BirimFiyat" Width="90" />
+        <ColumnInfo Id="IndirimsizTutar" Width="110" />
+        <ColumnInfo Id="IndirimOran" Width="100" />
+        <ColumnInfo Id="IndirimTutar" SortIndex="0" SortOrder="Ascending" Width="117" />
+        <ColumnInfo Id="Tutar" Width="131" />
+      </Columns>
+    </ListView>
+  </Views>
+</Application>

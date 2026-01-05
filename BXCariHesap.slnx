@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="EasyTest" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="BXCariHesap/BXCariHesap.Blazor.Server/BXCariHesap.Blazor.Server.csproj" />
+  <Project Path="BXCariHesap/BXCariHesap.Module/BXCariHesap.Module.csproj" />
+  <Project Path="BXCariHesap/BXCariHesap.Win/BXCariHesap.Win.csproj" />
+</Solution>
